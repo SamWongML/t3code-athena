@@ -29,7 +29,8 @@ t3 theme show
 
 ## Match the reference layout
 
-- Enable **Settings → Labs → Boring sidebar (group by project)** for the project rows in the post. Resize the sidebar to about 18% of the window and close the thread details panel.
+- Enable **Settings → Labs → Boring sidebar (group by project)** for the project rows in the post. Resize the sidebar to about 18% of the window. T3 Code moves **Thread details** into a popover when space is tight. You can also close it manually.
+- The new-thread box follows **Settings → Appearance → Chat width**. The previews show **Comfortable**, which caps the box at 736 px with a 16 px interface. At the proportions in the post, **Wide** and **Full** both give the box the pictured narrow margins.
 - Open a new thread without a project. Use a landscape window near 1.85 to 1. T3 Code positions the heading and controls according to the available space.
 - The reference fits a 16 px interface and a 14 px prompt with 100% contrast. The theme puts T3 Code’s bundled Inter Variable first for the interface and prompt. The editor and terminal keep their existing fonts.
 - If the app displays an independent light and dark selector, choose Athena in both. The theme does not change your project grouping, provider, model, permissions or system appearance.
@@ -44,4 +45,4 @@ The supplied JPEG matched the composition but softened the pattern. The dark scr
 
 The sidebar tint is about 59% opaque. The composer uses 80% opacity with 16 px blur in dark mode and 12 px in light mode. The top gradient fades across the upper third. I added a subtle shadow to the access label and a translucent layer behind populated conversations for readability. Colors outside the screenshots, including code and terminal surfaces, follow the same palette and T3 Code’s native status colors.
 
-Checked with T3 Code Nightly 0.1.19-nightly.20261227.6872. The Appearance importer and CLI accepted both palettes. Both appearances were rendered on an isolated local profile. Future app layout changes may affect the CSS.
+Checked with T3 Code Nightly 0.1.19-nightly.20261228.6924. The Appearance importer and CLI accepted both palettes. In an isolated profile, the new-thread box matched the stock layout in both appearances at ten window widths from 1024 to 1720 px. Future app layout changes may affect the CSS.
